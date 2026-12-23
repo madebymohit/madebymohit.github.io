@@ -751,3 +751,19 @@ section.section.for-logo.mbm-whynot-stage {
   padding: 0 !important;
   white-space: nowrap !important;
 }
+/* Fix invisible typed text (black on black) in Contact & Footer inputs */
+.text-field-main,
+.text-field-main.area,
+#email-form input[type="text"],
+#email-form input[type="email"],
+#email-form textarea {
+  color: #f4f1ea !important;
+  caret-color: #f4f1ea !important;
+  background-color: transparent !important;
+}
+
+.text-field-main::placeholder,
+#email-form input::placeholder,
+#email-form textarea::placeholder {
+  color: rgba(244, 241, 234, 0.42) !important;
+}
