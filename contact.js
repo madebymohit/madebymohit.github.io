@@ -16,13 +16,10 @@
       e.stopPropagation();
 
       const val = (id) => (document.getElementById(id)?.value || '').trim();
-      const services = Array.from(form.querySelectorAll('input[name="service"]:checked'))
-        .map((cb) => cb.closest('label')?.querySelector('.w-form-label')?.textContent.trim())
-        .filter(Boolean);
-
       const name = val('Name');
       const email = val('Email');
       const origLabel = submitBtn ? submitBtn.value : 'Send Project Brief';
+
       if (submitBtn) {
         submitBtn.disabled = true;
         submitBtn.value = 'Sending...';
@@ -38,9 +35,6 @@
             from_name: 'MadeBYMOhit. Portfolio',
             name,
             email,
-            timeline: val('Timeline'),
-            budget: val('Budget'),
-            services: services.length ? services.join(', ') : 'Not sure yet',
             message: val('Text-Area'),
           }),
         });
@@ -49,7 +43,7 @@
           form.reset();
           form.style.display = 'none';
           if (done) {
-            done.innerHTML = '<div>Got it! Your brief was sent straight to Mohit—I&rsquo;ll reply soon.</div>';
+            done.innerHTML = '<div>Got it! Your brief was sent straight to MOhit&mdash;I&rsquo;ll reply soon.</div>';
             done.style.display = 'block';
           }
           if (fail) fail.style.display = 'none';
@@ -58,7 +52,7 @@
         }
       } catch {
         if (fail) {
-          fail.innerHTML = '<div>Something went wrong—please try again or email madebymohit.create@gmail.com.</div>';
+          fail.innerHTML = '<div>Something went wrong&mdash;please try again or email madebymohit.create@gmail.com.</div>';
           fail.style.display = 'block';
         }
       } finally {
