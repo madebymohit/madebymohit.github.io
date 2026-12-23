@@ -672,3 +672,82 @@ section.section.for-logo.mbm-whynot-stage {
     text-align: left;
   }
 }
+/* === Real "Worked with" Client Logos on about.html === */
+.mbm-worked-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1rem, 2.5vw, 2rem);
+  align-items: center;
+  width: 100%;
+}
+
+.mbm-client-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 110px;
+  padding: 1.5rem 1.25rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+  color: #f4f1ea;
+  transition: border-color 0.25s ease, transform 0.25s ease, background-color 0.25s ease;
+}
+
+.mbm-client-card:hover {
+  border-color: rgba(255, 255, 255, 0.35);
+  background: rgba(255, 255, 255, 0.06);
+  transform: translateY(-3px);
+}
+
+.mbm-client-card img {
+  max-height: 54px;
+  max-width: 190px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.mbm-logo-invert {
+  filter: grayscale(1) invert(1) contrast(1.4);
+  mix-blend-mode: screen;
+}
+
+.mbm-logo-nss {
+  max-height: 62px !important;
+  opacity: 0.94;
+}
+
+.mbm-client-viranis span {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.24em;
+  color: rgba(244, 241, 234, 0.85);
+}
+
+@media (max-width: 767px) {
+  .mbm-worked-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Center the single MOhit Suthar card on about.html after removing BAT */
+.team-grid {
+  grid-template-columns: minmax(0, 520px) !important;
+  justify-content: center !important;
+}
+/* Signature Mr Dafoe script label for "What I Do" on about.html */
+.mbm-script-label {
+  font-family: inherit !important;
+  font-size: clamp(2.2rem, 3.6vw, 3.2rem) !important;
+  font-weight: 700 !important;
+  line-height: 1.08 !important;
+  text-transform: none !important;
+  letter-spacing: -0.02em !important;
+  color: rgba(244, 241, 234, 0.55) !important;
+  padding: 0 !important;
+  white-space: nowrap !important;
+}
