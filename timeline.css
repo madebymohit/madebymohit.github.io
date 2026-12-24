@@ -77,7 +77,7 @@ html, body {
 
 .mbm-guide-bottom {
   position: absolute;
-  bottom: -54px;
+  bottom: -28px;
   left: 0;
   right: 0;
   display: flex;
@@ -767,3 +767,4 @@ section.section.for-logo.mbm-whynot-stage {
 #email-form textarea::placeholder {
   color: rgba(244, 241, 234, 0.42) !important;
 }
+.mbm-bottom-caption { display: none !important; }
